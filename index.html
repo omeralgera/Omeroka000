@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مركز صحي قرية بانت - رفاعة</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">🏥 مركز صحي قرية بانت</div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#doctors">الأطباء</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">☰</div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>صحتكم أولويتنا</h1>
+            <p>نقدم رعاية طبية متكاملة لأهالي قرية بانت شرق الجزيرة - مدينة رفاعة على مدار 24 ساعة</p>
+            <button onclick="scrollToSection('contact')">احجز موعد</button>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>خدماتنا الطبية</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>العيادة العامة</h3>
+                <p>كشف عام + استشارات طبية يومياً من 8ص إلى 8م</p>
+            </div>
+            <div class="card">
+                <h3>الطوارئ</h3>
+                <p>خدمة طوارئ 24 ساعة مع سيارة إسعاف مجهزة</p>
+            </div>
+            <div class="card">
+                <h3>المختبر</h3>
+                <p>تحاليل دم، سكر، بول + نتائج سريعة</p>
+            </div>
+            <div class="card">
+                <h3>صيدلية</h3>
+                <p>توفير الأدوية الأساسية بأسعار مخفضة</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors" class="doctors">
+        <h2>فريقنا الطبي</h2>
+        <div class="doctor-list">
+            <div class="doctor">
+                <h4>د. أ</h4>
+                <p>طبيب عام</p>
+            </div>
+            <div class="doctor">
+                <h4>د. ف</h4>
+                <p>طبيبة أطفال</p>
+            </div>
+            <div class="doctor">
+                <h4>د. ي</h4>
+                <p>مختبرات طبية</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>تواصل معنا</h2>
+        <div class="contact-grid">
+            <div class="info">
+                <p><strong>العنوان:</strong> قرية بانت - شرق الجزيرة - مدينة رفاعة</p>
+                <p><strong>الهاتف:</strong> 0123456789</p>
+                <p><strong>الطوارئ:</strong> 0987654321</p>
+                <p><strong>ساعات العمل:</strong> 24 ساعة طوارئ / 8ص-8م عيادات</p>
+            </div>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="الاسم كامل" required>
+                <input type="tel" id="phone" placeholder="رقم الهاتف" required>
+                <textarea id="message" placeholder="سبب الزيارة" required></textarea>
+                <button type="submit">إرسال طلب حجز</button>
+                <p id="formMsg"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 مركز صحي قرية بانت - رفاعة - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
